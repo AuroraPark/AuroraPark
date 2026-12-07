@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="262" viewBox="0 0 1000 262" role="img" aria-labelledby="title desc">
+  <title id="title">Aurora Park — Software Engineer</title>
+  <desc id="desc">Mint and lilac contours twist across a midnight-blue field.</desc>
+  <defs>
+    <linearGradient id="night" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#101725"/><stop offset="1" stop-color="#202838"/></linearGradient>
+    <linearGradient id="silk" x1="0" y1="1" x2="1" y2="0" gradientUnits="objectBoundingBox"><stop stop-color="#61eabc"/><stop offset=".33" stop-color="#acf8d5"/><stop offset=".60" stop-color="#79c9ec"/><stop offset=".82" stop-color="#a69ffc"/><stop offset="1" stop-color="#efd0ff"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#497778" stop-opacity=".45"/><stop offset="1" stop-color="#335b61" stop-opacity="0"/></radialGradient>
+    <clipPath id="frame"><rect width="1000" height="262" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="262" fill="url(#night)"/>
+    <ellipse cx="801" cy="137" rx="284" ry="215" fill="url(#light)"/>
+    <g fill="none" stroke="url(#silk)" stroke-width="1.45" opacity=".93">
+      <path d="M407 302 C568 302 551 -85 679 70 S890 18 1033 -40"/>
+      <path d="M407 303 C568 299 554 -83 682 72 S891 14 1033 -42"/>
+      <path d="M407 304 C568 296 558 -81 685 74 S892 10 1033 -43"/>
+      <path d="M407 305 C568 293 561 -80 687 77 S893 6 1033 -45"/>
+      <path d="M407 306 C568 289 564 -78 690 79 S894 2 1033 -46"/>
+      <path d="M407 307 C568 286 567 -76 693 81 S896 -1 1033 -48"/>
+      <path d="M407 308 C568 283 571 -74 696 83 S897 -5 1033 -49"/>
+      <path d="M407 309 C568 280 574 -72 699 85 S898 -9 1033 -51"/>
+      <path d="M407 310 C568 277 577 -71 701 87 S899 -13 1033 -52"/>
+      <path d="M407 311 C568 274 580 -69 704 90 S900 -17 1033 -54"/>
+      <path d="M407 312 C568 271 584 -67 707 92 S901 -21 1033 -56"/>
+      <path d="M407 313 C568 268 587 -65 710 94 S902 -25 1033 -57"/>
+      <path d="M407 314 C568 264 590 -64 713 96 S903 -29 1033 -59"/>
+      <path d="M407 315 C568 261 594 -62 716 98 S904 -33 1033 -60"/>
+      <path d="M407 316 C568 258 597 -60 718 100 S905 -37 1033 -62"/>
+      <path d="M407 317 C568 255 600 -58 721 103 S907 -40 1033 -63"/>
+      <path d="M407 318 C568 252 603 -56 724 105 S908 -44 1033 -65"/>
+      <path d="M407 319 C568 249 607 -55 727 107 S909 -48 1033 -66"/>
+      <path d="M407 320 C568 246 610 -53 730 109 S910 -52 1033 -68"/>
+      <path d="M407 321 C568 243 613 -51 732 111 S911 -56 1033 -70"/>
+      <path d="M407 322 C568 239 617 -49 735 113 S912 -60 1033 -71"/>
+      <path d="M407 323 C568 236 620 -47 738 116 S913 -64 1033 -73"/>
+      <path d="M407 324 C568 233 623 -46 741 118 S914 -68 1033 -74"/>
+      <path d="M407 325 C568 230 626 -44 744 120 S915 -72 1033 -76"/>
+      <path d="M407 326 C568 227 630 -42 746 122 S917 -75 1033 -77"/>
+      <path d="M407 327 C568 224 633 -40 749 124 S918 -79 1033 -79"/>
+      <path d="M407 328 C568 221 636 -39 752 126 S919 -83 1033 -80"/>
+      <path d="M407 329 C568 218 639 -37 755 129 S920 -87 1033 -82"/>
+      <path d="M407 330 C568 214 643 -35 758 131 S921 -91 1033 -83"/>
+      <path d="M407 331 C568 211 646 -33 760 133 S922 -95 1033 -85"/>
+      <path d="M407 332 C568 208 649 -31 763 135 S923 -99 1033 -87"/>
+      <path d="M407 333 C568 205 653 -30 766 137 S924 -103 1033 -88"/>
+      <path d="M407 334 C568 202 656 -28 769 139 S925 -107 1033 -90"/>
+      <path d="M407 335 C568 199 659 -26 772 142 S927 -110 1033 -91"/>
+      <path d="M407 336 C568 196 662 -24 774 144 S928 -114 1033 -93"/>
+      <path d="M407 337 C568 193 666 -22 777 146 S929 -118 1033 -94"/>
+      <path d="M407 338 C568 189 669 -21 780 148 S930 -122 1033 -96"/>
+      <path d="M407 339 C568 186 672 -19 783 150 S931 -126 1033 -97"/>
+      <path d="M407 340 C568 183 676 -17 786 152 S932 -130 1033 -99"/>
+      <path d="M407 341 C568 180 679 -15 789 155 S933 -134 1033 -101"/>
+      <path d="M407 342 C568 177 682 -14 791 157 S934 -138 1033 -102"/>
+      <path d="M407 343 C568 174 685 -12 794 159 S935 -142 1033 -104"/>
+      <path d="M407 344 C568 171 689 -10 797 161 S936 -146 1033 -105"/>
+      <path d="M407 345 C568 168 692 -8 800 163 S938 -149 1033 -107"/>
+      <path d="M407 346 C568 164 695 -6 803 165 S939 -153 1033 -108"/>
+      <path d="M407 347 C568 161 698 -5 805 168 S940 -157 1033 -110"/>
+      <path d="M407 348 C568 158 702 -3 808 170 S941 -161 1033 -111"/>
+      <path d="M407 349 C568 155 705 -1 811 172 S942 -165 1033 -113"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" fill="#f8faf9">
+      <text x="47" y="68" font-family="monospace" font-size="15" letter-spacing="3" fill="#abefce">SOFTWARE ENGINEER</text>
+      <text x="43" y="153" font-size="75" font-weight="700" letter-spacing="-4">Aurora Park</text>
+      <text x="48" y="199" font-size="23" fill="#bfd0d7">Web engineering · AI tools · XR</text>
+    </g>
+  </g>
+</svg>
