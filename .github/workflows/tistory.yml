@@ -20,9 +20,14 @@ jobs:
     timeout-minutes: 4
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
-      - name: List the three newest posts
-        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # v1.9.8
-        with:
-          feed_list: https://mingnol2.tistory.com/rss
-          max_post_count: '3'
-          commit_message: 'Refresh recent posts from 거북이 개발자'
+      - name: Read latest Tistory posts
+        run: python3 .github/scripts/refresh_posts.py
+      - name: Publish changed writing section
+        run: |
+          if git diff --quiet -- README.md; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m 'Refresh recent posts from 거북이 개발자'
+          git pull --rebase origin main
+          git push origin HEAD:main
