@@ -1,9 +1,30 @@
-# AuroraPark
+<img src="./assets/aurora.svg" width="100%" alt="Aurora Park · Software Engineer · Web engineering, AI tools, XR">
 
-AI 애플리케이션에서 도구의 출력을 어떻게 검증하고, 사람의 승인을 어느 단계에 둘지에 관심이 있습니다. 백엔드에서는 기능을 변경하는 권한과 실행 시점에 그 기능을 평가하는 경로를 구분해 설계했습니다.
+React와 TypeScript로 웹을 만들고, Three.js로 교실에서 쓸 XR 교구를 개발합니다. 요즘은 AI 도구의 답을 원문과 대조하고, 사용자가 결과를 고칠 수 있는 흐름을 실험하고 있어요.
 
-- **Feature Flag API** · Node.js와 TypeScript로 플래그 변경, 단건·일괄 평가, 변경 이력 조회를 구현했습니다. 관리 서비스와 모의 런타임이 각각 이 API를 어떻게 사용하는지 살펴볼 수 있습니다. [코드와 실행 방법](https://github.com/AuroraPark/feature-flag-api)
-- **Job Agent Lab** · 합성 공고의 요건을 원문 줄 번호와 함께 추출하고 합성 이력서의 기술 근거와 대조하는 로컬 실험입니다. 규칙 기반 분석 결과를 승인·수정·취소하는 흐름과, 제목 없는 공고에서 요건을 놓치는 경우를 평가했습니다.
-- **JellyDiary** · React와 TypeScript로 만든 팀 다이어리 프로젝트입니다. 화면별 컴포넌트 구성과 TanStack Query를 이용한 서버 상태 관리를 확인할 수 있습니다. [협업 저장소](https://github.com/AuroraPark/JellyDiary_FE)
+[![외벽 로봇 관제 데모 열기](https://img.shields.io/badge/LIVE_DEMO-Facade_Ops-99e5c2?style=flat-square&labelColor=202b38)](https://facade-ops-demo.vercel.app/)
+[![거북이 개발자 블로그 열기](https://img.shields.io/badge/DEV_BLOG-Tistory-cfc4fa?style=flat-square&labelColor=202b38)](https://mingnol2.tistory.com/)
 
-별도 샘플로 3D 관제 화면을 볼 수 있습니다. [3D 관제 데모](https://facade-ops-demo.vercel.app/)
+## 대표 프로젝트
+
+| 프로젝트 | 살펴볼 내용 |
+| --- | --- |
+| [**Feature Flag API**](https://github.com/AuroraPark/feature-flag-api) | 관리자가 기능을 켜거나 끈 뒤, 실행 중인 서비스가 값을 읽는 과정. PostgreSQL에 변경 이력을 남기고 Redis로 평가 결과를 캐시합니다. |
+| [**Job Agent Lab**](https://github.com/AuroraPark/job-agent-lab) | 합성 채용공고에서 뽑은 요건을 원문 줄 번호까지 추적합니다. 규칙 기반 분석 결과를 사람이 승인하거나 수정하는 로컬 실험입니다. |
+| [**JellyDiary**](https://github.com/AuroraPark/JellyDiary_FE) | 반려동물의 일상을 함께 기록하는 팀 프로젝트. React 피드와 그룹 다이어리의 서버 상태를 TanStack Query로 관리합니다. |
+
+**브라우저에서 써보기** · [외벽 로봇 관제 데모](https://facade-ops-demo.vercel.app/)에서 **다음 이벤트**를 누르면 가상 로봇의 상태와 작업 로그가 함께 바뀝니다.
+
+## 주로 쓰는 기술
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,threejs,nodejs,postgres,redis,docker&amp;theme=dark">
+  <img src="https://skillicons.dev/icons?i=react,ts,threejs,nodejs,postgres,redis,docker&amp;theme=light" width="338" alt="React, TypeScript, Three.js, Node.js, PostgreSQL, Redis, Docker">
+</picture>
+
+## 개발 노트
+
+<!-- BLOG-POST-LIST:START -->
+- [Three.js로 초등 VR 수업의 헤드셋 착용법 설명하기](https://mingnol2.tistory.com/entry/Threejs-초등학교-VR-수업에서-헤드셋-착용법을-가르치기까지)
+- [JellyDiary에서 MSW로 백엔드 API 모킹하기](https://mingnol2.tistory.com/entry/🐾JellyDiary-React-에서-MSWMockServiceWorker-이용하여-API-백엔드-Mocking-하기)
+<!-- BLOG-POST-LIST:END -->
