@@ -1,0 +1,28 @@
+name: Refresh Tistory posts
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 22 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/tistory.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-tistory
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - name: List the three newest posts
+        uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # v1.9.8
+        with:
+          feed_list: https://mingnol2.tistory.com/rss
+          max_post_count: '3'
+          commit_message: 'Refresh recent posts from 거북이 개발자'
