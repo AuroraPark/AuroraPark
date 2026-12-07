@@ -18,7 +18,7 @@ React와 TypeScript로 웹을 만들고, Three.js로 교실에서 쓸 XR 교구�
 ## 주로 쓰는 기술
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,ts,threejs,nodejs,postgres,redis,docker&amp;theme=dark">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cts%2Cthreejs%2Cnodejs%2Cpostgres%2Credis%2Cdocker&amp;theme=dark">
   <img src="https://skillicons.dev/icons?i=react,ts,threejs,nodejs,postgres,redis,docker&amp;theme=light" width="338" alt="React, TypeScript, Three.js, Node.js, PostgreSQL, Redis, Docker">
 </picture>
 
