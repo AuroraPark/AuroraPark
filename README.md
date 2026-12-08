@@ -26,8 +26,8 @@ React와 TypeScript로 웹을 만들고, Three.js로 교실에서 쓸 XR 교구�
 
 <!-- BLOG-POST-LIST:START -->
 <ul>
-<li><a href="https://mingnol2.tistory.com/entry/Threejs-%EC%B4%88%EB%93%B1%ED%95%99%EA%B5%90-VR-%EC%88%98%EC%97%85%EC%97%90%EC%84%9C-%ED%97%A4%EB%93%9C%EC%85%8B-%EC%B0%A9%EC%9A%A9%EB%B2%95%EC%9D%84-%EA%B0%80%EB%A5%B4%EC%B9%98%EA%B8%B0%EA%B9%8C%EC%A7%80">[Three.js] 초등학교 VR 수업에서 헤드셋 착용법을 가르치기까지</a></li>
-<li><a href="https://mingnol2.tistory.com/entry/JS-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%80%EC%9E%85-%EA%B8%B0%EB%B3%B8%ED%98%95primitive-%EC%B0%B8%EC%A1%B0%ED%98%95reference">[JS] 데이터 타입 - 기본형(primitive) 참조형(reference)</a></li>
-<li><a href="https://mingnol2.tistory.com/entry/React-%EC%98%A4%EB%A5%98-%ED%95%B4%EA%B2%B0-%EC%98%A4%EB%A5%98-JSXIntrinsicElements-%ED%98%95%EC%8B%9D%EC%97%90-div-%EC%86%8D%EC%84%B1%EC%9D%B4-%EC%97%86%EC%8A%B5%EB%8B%88%EB%8B%A4ts2339">[React] 오류 해결 : 오류 &#x27;JSX.IntrinsicElements&#x27; 형식에 &#x27;div&#x27; 속성이 없습니다.ts(2339)</a></li>
+<li><a href="https://mingnol2.tistory.com/entry/Nodejs-%C2%B7-Redis-%EA%B8%B0%EB%8A%A5-%ED%94%8C%EB%9E%98%EA%B7%B8%EB%A5%BC-%EA%BB%90%EB%8A%94%EB%8D%B0%EB%8F%84-%EC%9D%B4%EC%A0%84-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%82%A8%EB%8A%94-%EC%9D%B4%EC%9C%A0">[Node.js &amp;middot; Redis] 기능 플래그를 껐는데도 이전 결과가 남는 이유</a></li>
+<li><a href="https://mingnol2.tistory.com/entry/TypeScript-JellyDiary-%EB%B9%8C%EB%93%9C%EB%A5%BC-%EB%A9%88%EC%B6%98-NodeJSTimeout-%ED%95%9C-%EC%A4%84">[TypeScript] JellyDiary 빌드를 멈춘 NodeJS.Timeout 한 줄</a></li>
+<li><a href="https://mingnol2.tistory.com/entry/Threejs-GLB-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EB%8F%8C%EB%A0%A4%EB%8F%84-%EB%A0%8C%EC%A6%88%EB%A5%BC-%EB%94%B0%EB%9D%BC%EA%B0%80%EB%8A%94-%ED%95%AB%EC%8A%A4%ED%8C%9F-%EB%A7%8C%EB%93%A4%EA%B8%B0">[Three.js] GLB 모델을 돌려도 렌즈를 따라가는 핫스팟 만들기</a></li>
 </ul>
 <!-- BLOG-POST-LIST:END -->
