@@ -26,7 +26,7 @@ React와 TypeScript로 웹을 만들고, Three.js로 교실에서 쓸 XR 교구�
 
 <!-- BLOG-POST-LIST:START -->
 <ul>
-<li><a href="https://mingnol2.tistory.com/entry/Nodejs-%C2%B7-Redis-%EA%B8%B0%EB%8A%A5-%ED%94%8C%EB%9E%98%EA%B7%B8%EB%A5%BC-%EA%BB%90%EB%8A%94%EB%8D%B0%EB%8F%84-%EC%9D%B4%EC%A0%84-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%82%A8%EB%8A%94-%EC%9D%B4%EC%9C%A0">[Node.js &amp;amp;middot; Redis] 기능 플래그를 껐는데도 이전 결과가 남는 이유</a></li>
+<li><a href="https://mingnol2.tistory.com/entry/Nodejs-%C2%B7-Redis-%EA%B8%B0%EB%8A%A5-%ED%94%8C%EB%9E%98%EA%B7%B8%EB%A5%BC-%EA%BB%90%EB%8A%94%EB%8D%B0%EB%8F%84-%EC%9D%B4%EC%A0%84-%EA%B2%B0%EA%B3%BC%EA%B0%80-%EB%82%A8%EB%8A%94-%EC%9D%B4%EC%9C%A0">[Node.js &amp;middot; Redis] 기능 플래그를 껐는데도 이전 결과가 남는 이유</a></li>
 <li><a href="https://mingnol2.tistory.com/entry/TypeScript-JellyDiary-%EB%B9%8C%EB%93%9C%EB%A5%BC-%EB%A9%88%EC%B6%98-NodeJSTimeout-%ED%95%9C-%EC%A4%84">[TypeScript] JellyDiary 빌드를 멈춘 NodeJS.Timeout 한 줄</a></li>
 <li><a href="https://mingnol2.tistory.com/entry/Threejs-GLB-%EB%AA%A8%EB%8D%B8%EC%9D%84-%EB%8F%8C%EB%A0%A4%EB%8F%84-%EB%A0%8C%EC%A6%88%EB%A5%BC-%EB%94%B0%EB%9D%BC%EA%B0%80%EB%8A%94-%ED%95%AB%EC%8A%A4%ED%8C%9F-%EB%A7%8C%EB%93%A4%EA%B8%B0">[Three.js] GLB 모델을 돌려도 렌즈를 따라가는 핫스팟 만들기</a></li>
 </ul>
